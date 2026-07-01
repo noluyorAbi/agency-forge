@@ -1,0 +1,19 @@
+{
+  "slug": "mueller-kfz",
+  "content": {
+    "name": "Müller KFZ-Werkstatt",
+    "trade": "KFZ-Werkstatt",
+    "city": "München",
+    "tagline": "Ihre Meisterwerkstatt in Schwabing",
+    "about": "Familienbetrieb seit 1998, spezialisiert auf deutsche Fabrikate.",
+    "services": [
+      { "name": "Inspektion", "description": "Wartung nach Herstellervorgabe." },
+      { "name": "HU/AU", "description": "Hauptuntersuchung direkt vor Ort." },
+      { "name": "Reifenwechsel", "description": "Einlagerung inklusive." }
+    ],
+    "phone": "+49 89 1234567",
+    "email": "kontakt@mueller-kfz.example",
+    "address": "Leopoldstraße 1, 80802 München"
+  },
+  "photos": []
+}
