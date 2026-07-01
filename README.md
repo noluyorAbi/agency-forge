@@ -10,7 +10,9 @@ one, and never touches a business's name or inbox without their consent.**
 [![Pipeline](https://img.shields.io/badge/pipeline-8%20stages-5eead4?style=flat-square)](#how-it-works)
 [![License](https://img.shields.io/badge/license-MIT-lightgrey?style=flat-square)](./LICENSE)
 
-<video src="https://raw.githubusercontent.com/noluyorAbi/agency-forge/main/assets/promo.mp4" controls muted playsinline width="720"></video>
+[![Demo](https://raw.githubusercontent.com/noluyorAbi/agency-forge/main/assets/promo.gif)](https://raw.githubusercontent.com/noluyorAbi/agency-forge/main/assets/promo.mp4)
+
+<sub>click the demo for the full-resolution video</sub>
 
 </div>
 
